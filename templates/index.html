@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal | Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263445;
+        }
+
+        nav {
+            background: #172b4d;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav a {
+            color: #dce6f5;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #62c5ff;
+        }
+
+        .hero {
+            min-height: 420px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #172b4d, #2463a6);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.7;
+            max-width: 600px;
+            color: #e0ebf8;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 13px 25px;
+            background: #ffffff;
+            color: #172b4d;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: #dceeff;
+        }
+
+        .info {
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .info h2 {
+            margin-bottom: 15px;
+            color: #172b4d;
+        }
+
+        .info p {
+            color: #65758b;
+            line-height: 1.7;
+        }
+
+        footer {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Student Portal</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/students">Students</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Welcome to Student Portal</h1>
+
+        <p>
+            Your simple and organized platform for exploring
+            student information and academic departments.
+        </p>
+
+        <a href="/students" class="button">
+            Explore Students
+        </a>
+    </section>
+
+    <section class="info">
+        <h2>Everything in One Place</h2>
+
+        <p>
+            This application demonstrates a simple web portal
+            developed using Python Flask and deployed through
+            Microsoft Azure App Service.
+        </p>
+    </section>
+
+    <footer>
+        <p>Student Portal | Built with Python Flask</p>
+    </footer>
+
+</body>
+</html>

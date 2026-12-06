@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal | Students</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263445;
+        }
+
+        nav {
+            background: #172b4d;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+        }
+
+        nav a {
+            color: #dce6f5;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        nav a:hover {
+            color: #62c5ff;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 55px auto;
+            padding: 20px;
+        }
+
+        .heading {
+            margin-bottom: 25px;
+        }
+
+        .heading h1 {
+            color: #172b4d;
+            margin-bottom: 10px;
+        }
+
+        .heading p {
+            color: #65758b;
+        }
+
+        .table-card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #172b4d;
+            color: white;
+            text-align: left;
+            padding: 16px;
+        }
+
+        td {
+            padding: 16px;
+            border-bottom: 1px solid #e7edf4;
+        }
+
+        tr:hover td {
+            background: #f3f7fc;
+        }
+
+        .student-name {
+            font-weight: bold;
+            color: #2463a6;
+        }
+
+        .department {
+            background: #e8f2ff;
+            color: #2463a6;
+            padding: 6px 10px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        footer {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .table-card {
+                padding: 12px;
+            }
+
+            th, td {
+                padding: 12px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>Student Portal</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/students">Students</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <div class="heading">
+            <h1>Student Directory</h1>
+            <p>Explore the sample student records below.</p>
+        </div>
+
+        <div class="table-card">
+
+            <table>
+                <tr>
+                    <th>#</th>
+                    <th>Student Name</th>
+                    <th>Department</th>
+                </tr>
+
+                {% for student in students %}
+
+                <tr>
+                    <td>{{ loop.index }}</td>
+
+                    <td class="student-name">
+                        {{ student.name }}
+                    </td>
+
+                    <td>
+                        <span class="department">
+                            {{ student.department }}
+                        </span>
+                    </td>
+                </tr>
+
+                {% endfor %}
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Student Portal | Built with Python Flask
+    </footer>
+
+</body>
+</html>
